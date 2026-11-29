@@ -73,7 +73,7 @@
 25. [DRAFTED 2026-11-26 google-ads-smart-bidding-exploration-roas] Google Ads Smart Bidding Exploration lowering ROAS
 - Target query: Google Ads Smart Bidding Exploration lowering ROAS | Secondary: Performance Max exploring below target ROAS, Shopping campaign accepting a lower ROAS before Black Friday | Intent: Owner whose campaign can bid 5 to 30 percent under target into peak, and is about to raise budget on a number that is no longer the real target.
 
-26. AI Max for Shopping vs Performance Max
+26. [DRAFTED 2026-11-29 ai-max-for-shopping-vs-performance-max] AI Max for Shopping vs Performance Max
 - Target query: AI Max for Shopping vs Performance Max | Secondary: feed only Performance Max worth it, Standard Shopping maximize conversion value | Intent: Owner deciding this week whether to drop feed-only PMax after Standard Shopping gained value bidding in mid-November 2026.
 
 27. Google Merchant Center promotion disapproved
@@ -84,3 +84,18 @@
 
 29. Google Shopping product titles for cycling and outdoor kit
 - Target query: Google Shopping product title formula cycling | Secondary: outdoor product feed titles Google Ads, bike helmet title Merchant Center | Intent: Specialist whose feed titles are the catalogue name, so Shopping never matches the query the buyer actually types.
+
+30. Google Ads ROAS dropped after Black Friday
+- Target query: Google Ads ROAS dropped after Black Friday | Secondary: turn off seasonality adjustment after sale, December Google Ads budget ecommerce | Intent: Owner this week whose sale ROAS collapsed and is about to pause Performance Max, or leave the Black Friday seasonality adjustment running into December.
+
+31. Google Merchant Center CSS not selected UK
+- Target query: Google Merchant Center CSS not selected UK | Secondary: free listings disapproved CSS not selected, Shopping ads still running free listings gone | Intent: UK store whose free Shopping listings vanished while paid Shopping is still spending.
+
+32. Google Shopping sale badge disappeared
+- Target query: Google Shopping sale badge disappeared | Secondary: Merchant Center sale price longer than 30 days, strikethrough price not showing UK | Intent: Store whose Christmas markdown has sat in sale_price since early November and lost the badge before peak gifting.
+
+33. Christmas Google Shopping ads for fishing gifts
+- Target query: Christmas Google Shopping ads for fishing gifts | Secondary: tackle shop Google Ads winter clothing, fishing advent calendar Google Ads | Intent: Tackle retailer still bidding on rods in December instead of calendars, gift cards, and winter clothing.
+
+34. Google Ads Demand Gen seasonality adjustment left on
+- Target query: Google Ads Demand Gen seasonality adjustment | Secondary: Demand Gen ROAS drop after Black Friday, turn off Demand Gen seasonality adjustment | Intent: Owner who turned on the 18 Nov 2026 Demand Gen adjustment for the sale and has not set an end date.

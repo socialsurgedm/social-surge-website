@@ -59,3 +59,4 @@ A running record of every post drafted or published, in chronological order.
 - 2026-11-22 google-merchant-center-shipping-mismatch-uk -- Google Merchant Center shipping mismatch UK
 - 2026-11-24 performance-max-sending-traffic-wrong-pages -- Performance Max sending traffic to the wrong pages
 - 2026-11-26 google-ads-smart-bidding-exploration-roas -- Google Ads Smart Bidding Exploration lowering ROAS
+- 2026-11-29 ai-max-for-shopping-vs-performance-max — AI Max for Shopping vs Performance Max
