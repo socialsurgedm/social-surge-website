@@ -76,7 +76,7 @@
 26. [DRAFTED 2026-11-29 ai-max-for-shopping-vs-performance-max] AI Max for Shopping vs Performance Max
 - Target query: AI Max for Shopping vs Performance Max | Secondary: feed only Performance Max worth it, Standard Shopping maximize conversion value | Intent: Owner deciding this week whether to drop feed-only PMax after Standard Shopping gained value bidding in mid-November 2026.
 
-27. Google Merchant Center promotion disapproved
+27. [DRAFTED 2026-12-01 google-merchant-center-promotion-disapproved] Google Merchant Center promotion disapproved
 - Target query: Google Merchant Center promotion disapproved | Secondary: Black Friday code not showing on Shopping ads, sale price already on the product page promotion rejected | Intent: Store whose Friday offer badge is stuck in review, or whose products got pulled because the discount is already the landing-page price.
 
 28. Google Shopping products approved but not showing
