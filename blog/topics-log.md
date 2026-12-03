@@ -61,3 +61,4 @@ A running record of every post drafted or published, in chronological order.
 - 2026-11-26 google-ads-smart-bidding-exploration-roas -- Google Ads Smart Bidding Exploration lowering ROAS
 - 2026-11-29 ai-max-for-shopping-vs-performance-max — AI Max for Shopping vs Performance Max
 - 2026-12-01 google-merchant-center-promotion-disapproved — Google Merchant Center promotion disapproved
+- 2026-12-03 google-shopping-products-approved-but-not-showing — Google Shopping products approved but not showing

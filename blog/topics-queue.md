@@ -79,7 +79,7 @@
 27. [DRAFTED 2026-12-01 google-merchant-center-promotion-disapproved] Google Merchant Center promotion disapproved
 - Target query: Google Merchant Center promotion disapproved | Secondary: Black Friday code not showing on Shopping ads, sale price already on the product page promotion rejected | Intent: Store whose Friday offer badge is stuck in review, or whose products got pulled because the discount is already the landing-page price.
 
-28. Google Shopping products approved but not showing
+28. [DRAFTED 2026-12-03 google-shopping-products-approved-but-not-showing] Google Shopping products approved but not showing
 - Target query: Google Shopping products approved but not showing | Secondary: approved products zero impressions Performance Max, Shopping feed label mismatch | Intent: Merchant Center looks clean but bestsellers have no impressions going into Black Friday.
 
 29. Google Shopping product titles for cycling and outdoor kit
