@@ -1,10 +1,8 @@
 /**
- * /reports/axle.energy/audit/proposal — Basic Auth gate.
- * Private client report. No indexing, no cache, no analytics.
+ * Private client reports under /reports/.
+ * Each path has its own Basic Auth gate. Other paths in this segment pass through.
  * Passwords come from Pages secrets. Missing or empty secrets fail closed.
  */
-const REALM = "Axle Energy audit";
-const PREFIX = "/reports/axle.energy/audit/proposal";
 
 function safeEqual(a, b) {
   const len = Math.max(a.length, b.length);
@@ -15,19 +13,39 @@ function safeEqual(a, b) {
   return diff === 0;
 }
 
-function allowed(env) {
-  return [
-    ["peter.kirby@axle.energy", env.AXLE_AUDIT_PETER_PASS || ""],
-    ["jack@social-surge.co.uk", env.AXLE_AUDIT_JACK_PASS || ""],
-  ];
+const GATES = [
+  {
+    prefix: "/reports/axle.energy/audit/proposal",
+    realm: "Axle Energy audit",
+    users(env) {
+      return [
+        ["peter.kirby@axle.energy", env.AXLE_AUDIT_PETER_PASS || ""],
+        ["jack@social-surge.co.uk", env.AXLE_AUDIT_JACK_PASS || ""],
+      ];
+    },
+  },
+  {
+    prefix: "/reports/strike.footwear/audit/proposal",
+    realm: "Strike Footwear audit",
+    users(env) {
+      return [
+        ["ashley.knight@strike-footwear.com", env.STRIKE_AUDIT_ASHLEY_PASS || ""],
+        ["olive@overlandshoes.co.uk", env.STRIKE_AUDIT_OLIVE_PASS || ""],
+        ["jack@social-surge.co.uk", env.STRIKE_AUDIT_JACK_PASS || ""],
+      ];
+    },
+  },
+];
+
+function gateFor(path) {
+  return GATES.find((gate) => path === gate.prefix || path.startsWith(gate.prefix + "/"));
 }
 
 export async function onRequest(context) {
   const url = new URL(context.request.url);
   const path = url.pathname.replace(/\/+$/, "") || "/";
-  if (path !== PREFIX && !path.startsWith(PREFIX + "/")) {
-    return context.next();
-  }
+  const gate = gateFor(path);
+  if (!gate) return context.next();
 
   const header = context.request.headers.get("Authorization") || "";
   let ok = false;
@@ -37,7 +55,7 @@ export async function onRequest(context) {
       const idx = decoded.indexOf(":");
       const user = decoded.slice(0, idx).trim().toLowerCase();
       const pass = decoded.slice(idx + 1);
-      ok = allowed(context.env).some(([email, expected]) =>
+      ok = gate.users(context.env).some(([email, expected]) =>
         expected.length > 0 && safeEqual(user, email) && safeEqual(pass, expected)
       );
     } catch (e) {
@@ -49,7 +67,7 @@ export async function onRequest(context) {
     return new Response("Authentication required", {
       status: 401,
       headers: {
-        "WWW-Authenticate": `Basic realm="${REALM}", charset="UTF-8"`,
+        "WWW-Authenticate": `Basic realm="${gate.realm}", charset="UTF-8"`,
         "Cache-Control": "no-store",
         "X-Robots-Tag": "noindex, nofollow, noarchive",
         "Referrer-Policy": "no-referrer",
