@@ -1,25 +1,35 @@
 # Search engines and AI assistants are welcome to read this site.
 User-agent: *
 Allow: /
+Disallow: /reports/
 
 # AI search and assistant crawlers (allowed explicitly so they can cite us)
 User-agent: GPTBot
 Allow: /
+Disallow: /reports/
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /reports/
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /reports/
 User-agent: PerplexityBot
 Allow: /
+Disallow: /reports/
 User-agent: ClaudeBot
 Allow: /
+Disallow: /reports/
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /reports/
 User-agent: Google-Extended
 Allow: /
+Disallow: /reports/
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /reports/
 User-agent: Bingbot
 Allow: /
+Disallow: /reports/
 
 Sitemap: https://social-surge.co.uk/sitemap.xml
